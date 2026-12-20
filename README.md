@@ -1,6 +1,6 @@
 //
 Info
-- @Tired-DJ
+- @Tired-DJ, AKA Trash Cat
 - Preferred name: Dj
 - Pronouns: Any - Don't mind what is used
 - Languages: C#, C++, Python
