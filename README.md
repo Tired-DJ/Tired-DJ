@@ -1,11 +1,11 @@
-/////////////
+//
 Info
 - @Tired-DJ
 - Preferred name: Dj
-- Pronouns: Any - Don't mind or really care too much, but prefers he/him
-- Languages: C#, C++ (Currently learning), Python
+- Pronouns: Any - Don't mind what is used
+- Languages: C#, C++, Python
 
-/////////////
+//
 Communication
-- If you need something, DM me on Discord (iykyk, otherwise ask someone who does, again, iykyk--)
-- It may take me a while to respond because my brain struggles to process things sometimes and often overthinks, so bear with :']
+- For those who know me and need something, DM me on Discord
+- For those who found me via my portfolio, message me via the email provided at the bottom of my portfolio
